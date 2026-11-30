@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `████░░░░░░░░░░░░░░░░` **75/396** (19%)
+**전체** `████░░░░░░░░░░░░░░░░` **78/396** (20%)
 
-<progress value="75" max="396"></progress>
+<progress value="78" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 4/47 (9%) | `█░░░░░░░░░` |
+| Ch4. 조건문 | 7/47 (15%) | `██░░░░░░░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -171,9 +171,9 @@
 
 ### L2. if else 조건문
 
-- [ ] [시험 통과 여부 확인하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-verify-test-passed) · 기본 · 쉬움
-- [ ] [정수의 조건 여부](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-numbers-condition) · 연습 · 쉬움
-- [ ] [비교에 따른 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/test-operation-based-on-comparison) · 테스트 · 쉬움
+- [x] [시험 통과 여부 확인하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-verify-test-passed) · 기본 · 쉬움
+- [x] [정수의 조건 여부](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-numbers-condition) · 연습 · 쉬움
+- [x] [비교에 따른 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/test-operation-based-on-comparison) · 테스트 · 쉬움
 
 ### L3. 삼항 연산자
 
