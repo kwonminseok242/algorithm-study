@@ -13,34 +13,34 @@
 
 ## 진행률
 
-> Python 분모는 코드트리 공식 문제 수(Trail1 **395** · Trail2 **241**, [안내](https://www.codetree.ai/ko/trail-info)).  
-> Trail 2 분자 = 이 저장소 풀이 수 · Java = [체크리스트](codetree/java/meta/Java_Trail1_체크리스트.md)(**396**문제).
+> 진행률은 각 체크리스트의 `[x]` 개수입니다. 분모는 코드트리 커리큘럼 문제 수입니다.  
+> [Python Trail 1](codetree/python/meta/Python_Trail1_체크리스트.md) · [Python Trail 2](codetree/python/meta/Python_Trail2_체크리스트.md) · [Java Trail 1](codetree/java/meta/Java_Trail1_체크리스트.md)
 
 ### Python
 
-**Trail 1** `████████████████████` **395/395** (100%)  
-개념 노트 9/9 · novice Low 전체 완료
+**Trail 1** `████████████████████` **396/396** (100%)  
+[체크리스트](codetree/python/meta/Python_Trail1_체크리스트.md) 기준 · 전체 완료
 
-<progress value="395" max="395"></progress>
+<progress value="396" max="396"></progress>
 
-**Trail 2** `████░░░░░░░░░░░░░░░░` **53/241** (22%)  
-novice Mid · 저장소 풀이 53문제
+**Trail 2** `██████░░░░░░░░░░░░░░` **71/241** (29%)  
+[체크리스트](codetree/python/meta/Python_Trail2_체크리스트.md) 기준 · Ch1 · Ch2 · Ch3 · Ch5 진행
 
-<progress value="53" max="241"></progress>
+<progress value="71" max="241"></progress>
 
 ### Java
 
-**Trail 1** `████░░░░░░░░░░░░░░░░` **78/396** (20%)  
+**Trail 1** `████░░░░░░░░░░░░░░░░` **81/396** (20%)  
 [체크리스트](codetree/java/meta/Java_Trail1_체크리스트.md) 기준 · Ch1~Ch3 완료 · Ch4 진행
 
-<progress value="78" max="396"></progress>
+<progress value="81" max="396"></progress>
 
 | 트랙 | 상태 | 비고 |
 |---|---|---|
-| Python Trail 1 | 395/395 (100%) | novice Low |
-| Python Trail 2 | 53/241 (22%) | novice Mid |
+| Python Trail 1 | 396/396 (100%) | 전체 완료 |
+| Python Trail 2 | 71/241 (29%) | Ch1 · Ch2 · Ch3 · Ch5 진행 |
 | Python Trail 3~5 | 맛보기 | 풀이 일부만 |
-| Java Trail 1 | 78/396 (20%) | Ch1~Ch3 완료 · Ch4 진행 |
+| Java Trail 1 | 81/396 (20%) | Ch1~Ch3 완료 · Ch4 진행 |
 | SQL · 프로그래머스 | 병행 | `sql/`, `프로그래머스/` |
 
 ## 디렉터리
@@ -49,6 +49,7 @@ novice Mid · 저장소 풀이 53문제
 codetree/
   Trail_map.md             코드트리 Trail 전체 맵
   python/                  Python 노트·풀이
+    meta/                  Trail 체크리스트 · 진행률 스크립트
     trail1_notes/ …        챕터별 개념 노트
     trail1/ …              문제별 풀이 (.py + README)
   java/                    Java 노트·풀이
@@ -67,6 +68,7 @@ assets/                    README 이미지
 ### 코드트리 · Python
 
 - 노트: [codetree/python](codetree/python)
+- 진행률 원본: [Trail 1](codetree/python/meta/Python_Trail1_체크리스트.md) · [Trail 2](codetree/python/meta/Python_Trail2_체크리스트.md)
 - Trail 1 개념: [trail1_notes](codetree/python/trail1_notes) · 풀이: [trail1](codetree/python/trail1)
 - Trail 2 개념: [trail2_notes](codetree/python/trail2_notes) · 풀이: [trail2](codetree/python/trail2)
 - 아침 정리: [아침정리_trail1-2.md](codetree/python/아침정리_trail1-2.md)

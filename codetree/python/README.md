@@ -2,6 +2,8 @@
 
 빠르게 복습할 때는 [Trail 1·2 아침 정리노트](아침정리_trail1-2.md)를 봅니다.
 
+푼 문제는 [Trail 1 체크리스트](meta/Python_Trail1_체크리스트.md) · [Trail 2 체크리스트](meta/Python_Trail2_체크리스트.md)에서 `[x]`로 표시합니다. 그다음 [update_progress.py](meta/update_progress.py)를 실행하면 루트 README 진행률이 맞춰집니다.
+
 ## Trail 1. 프로그래밍 기초 — 개념 노트
 
 - [Ch1. 출력](trail1_notes/ch1_출력.md)

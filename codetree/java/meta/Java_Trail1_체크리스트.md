@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `████░░░░░░░░░░░░░░░░` **78/396** (20%)
+**전체** `████░░░░░░░░░░░░░░░░` **81/396** (20%)
 
-<progress value="78" max="396"></progress>
+<progress value="81" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 7/47 (15%) | `██░░░░░░░░` |
+| Ch4. 조건문 | 10/47 (21%) | `██░░░░░░░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -177,9 +177,9 @@
 
 ### L3. 삼항 연산자
 
-- [ ] [2개 중 최대](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-max-of-two-nums) · 기본 · 쉬움
-- [ ] [삼항연산자](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-ternary-operator) · 연습 · 쉬움
-- [ ] [삼항연산자 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-ternary-operator-2) · 테스트 · 쉬움
+- [x] [2개 중 최대](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-max-of-two-nums) · 기본 · 쉬움
+- [x] [삼항연산자](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-ternary-operator) · 연습 · 쉬움
+- [x] [삼항연산자 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-ternary-operator-2) · 테스트 · 쉬움
 
 ### L4. if elif else 조건문
 

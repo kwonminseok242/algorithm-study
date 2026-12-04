@@ -101,7 +101,7 @@ if readme_path.exists():
     )
     readme, n1 = re.subn(
         r"\*\*Trail 1\*\* `[^`]+` \*\*\d+/\d+\*\* \(\d+%\)  \n"
-        r"\[체크리스트\]\([^)]+\) 기준 · [^\n]+\n"
+        r"\[체크리스트\]\(codetree/java/meta/Java_Trail1_체크리스트\.md\) 기준 · [^\n]+\n"
         r"\n"
         r"<progress value=\"\d+\" max=\"\d+\"></progress>",
         java_section,

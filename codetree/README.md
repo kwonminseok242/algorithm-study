@@ -11,6 +11,7 @@ codetree/
 ## Python
 
 - [python/README.md](python/README.md)
+- 진행률: [Trail 1](python/meta/Python_Trail1_체크리스트.md) · [Trail 2](python/meta/Python_Trail2_체크리스트.md)
 - 아침 복습: [python/아침정리_trail1-2.md](python/아침정리_trail1-2.md)
 
 ## Java

@@ -1,0 +1,1721 @@
+[
+  {
+    "order": 1,
+    "name": "함수",
+    "alias": "functions",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "값을 반환하지 않는 함수",
+        "alias": "function-without-return-value",
+        "cards": [
+          [
+            "별 찍는 것을 5번 반복하기",
+            "intro-repeat-shooting-the-stars-five-times",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "반복 출력하기",
+            "intro-repeated-output",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "함수를 이용해 직사각형 만들기",
+            "intro-create-a-rectangle-using-a-function",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "숫자로 이루어진 사각형",
+            "challenge-rectangle-with-a-number",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 80",
+            "challenge-reading-k201835",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "최대공약수 구하기",
+            "challenge-find-the-greatest-common-divisor",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 72",
+            "challenge-reading-k201827",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 20",
+            "challenge-reading-k201544",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "최소공배수 구하기",
+            "test-find-the-least-common-multiple",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "값을 반환하는 함수",
+        "alias": "function-with-return-value",
+        "cards": [
+          [
+            "1부터 특정 수까지의 합",
+            "intro-sum-from-1-to-a-certain-number",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "정수의 최솟값",
+            "intro-minimum-value-of-an-integer",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "짝수이면서 합이 5의 배수인 수",
+            "intro-an-even-number-with-a-multiple-of-5-in-the-sum",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "함수를 이용한 369 게임",
+            "intro-369-games-using-functions",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "함수를 이용한 소수 판별",
+            "intro-decimal-decisions-using-functions",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "함수를 이용한 윤년 판별",
+            "intro-tell-the-function-using-a-leap-year",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "함수 f의 반환값",
+            "challenge-reading-k201534",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 46",
+            "challenge-reading-k201720",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 83",
+            "challenge-reading-k201840",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 51",
+            "challenge-reading-k201727",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "출력결과 56",
+            "challenge-reading-k201732",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "두 수의 거듭제곱",
+            "challenge-two-numbers-of-squares",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 22",
+            "challenge-reading-k201547",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 66",
+            "challenge-reading-k201820",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "사칙연산 함수",
+            "challenge-quadratic-operations-function",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "함수를 이용한 온전수 판별",
+            "challenge-determining-the-whole-number-using-a-function",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "함수를 이용한 합과 소수 판별",
+            "challenge-use-functions-to-determine-sums-and-decimals",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "출력결과 67",
+            "challenge-reading-k201821",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "함수를 이용한 연속부분수열 여부 판단하기",
+            "challenge-to-determine-whether-a-continuous-subsequence-is-made-using-a-function",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "2021년 날짜의 유무",
+            "challenge-with-or-without-2021",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "그 계절, 그 날",
+            "test-that-season-that-day",
+            "Test",
+            "Hard"
+          ]
+        ]
+      },
+      {
+        "order": 3,
+        "name": "Call by value / Call by reference",
+        "alias": "call-by-value-call-by-reference",
+        "cards": [
+          [
+            "두 정수 값 교환하기",
+            "intro-to-exchange-two-integer-values",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "짝수만 2로 나누기",
+            "intro-divide-even-numbers-by-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "palindrome 여부 판단하기",
+            "intro-determine-whether-palindrome-is-present",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "출력결과 75",
+            "challenge-reading-k201830",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "두 정수에 대한 연산값",
+            "challenge-operational-values-for-two-integers",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "절댓값으로 변경",
+            "challenge-find-the-absolute-value",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 65",
+            "challenge-reading-k201819",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "2개 이상의 알파벳",
+            "challenge-more-than-one-alphabet",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "두 정수에 대한 연산값 2",
+            "test-operational-values-for-two-integers-2",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 4,
+        "name": "변수의 영역",
+        "alias": "scope",
+        "cards": [
+          [
+            "함수를 이용한 부분 문자열의 위치 구하기",
+            "intro-find-the-location-of-a-substring-using-a-function",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "출력결과 84",
+            "intro-reading-84",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "출력결과 85",
+            "intro-reading-85",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "나누고 빼면서 합하기",
+            "challenge-divide-and-subtract-and-add-up",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 87",
+            "challenge-reading-87",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 86",
+            "challenge-reading-86",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "특정 구간의 합",
+            "test-sum-of-specific-intervals",
+            "Test",
+            "Easy"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 2,
+    "name": "재귀함수",
+    "alias": "recursive-functions",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "값을 반환하지 않는 재귀함수",
+        "alias": "recursive-function-no-return-value",
+        "cards": [
+          [
+            "반복 출력하기 2",
+            "intro-repeated-output-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "수 차례로 출력하기",
+            "intro-to-output-numerically",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "재귀함수를 이용한 별 출력",
+            "challenge-star-output-with-recursive-function",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 81",
+            "challenge-reading-k201838",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "재귀함수의 꽃",
+            "challenge-the-flower-of-the-recursive-function",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "재귀함수를 이용한 별 출력 2",
+            "test-star-output-with-recursive-function-2",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "값을 반환하는 재귀함수",
+        "alias": "recursive-function-with-return-value",
+        "cards": [
+          [
+            "1부터 특정 수까지의 합 2",
+            "intro-sum-from-1-to-a-certain-number-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "각 자리 숫자의 제곱",
+            "intro-square-of-each-digit",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "1이 되는 순간까지",
+            "intro-until-the-moment-I-reach-one",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "재귀함수를 이용한 피보나치 수",
+            "intro-fibonacci-using-recursive-function",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "출력결과 9",
+            "intro-reading-k201529",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "Factorial",
+            "challenge-factorial",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "홀수 짝수에 따른 출력값",
+            "challenge-output-value-based-on-odd-even-numbers",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 73",
+            "challenge-reading-k201828",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 52",
+            "challenge-reading-k201728",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "재귀함수를 이용한 최댓값",
+            "challenge-maximum-value-with-recursive-function",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "출력결과 18",
+            "challenge-reading-k201540",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "큰 수 자리수의 합",
+            "challenge-sum-of-large-numeric-digits",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 19",
+            "challenge-reading-k201542",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "재귀함수를 이용한 3N + 1 수열",
+            "challenge-3n-plus-1-sequence-with-recursive-function",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "100으로 나눈 나머지의 수열",
+            "challenge-sequence-of-remainder-divided-by-100",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "출력결과 28",
+            "challenge-reading-k201629",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "출력결과 82",
+            "challenge-reading-k201839",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "이상한 수열",
+            "challenge-a-strange-sequence",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "출력결과 29",
+            "challenge-reading-k201631",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "출력결과 27",
+            "challenge-reading-k201628",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "재귀함수를 이용한 최소공배수",
+            "test-least-common-multiple-using-recursive-function",
+            "Test",
+            "Hard"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 3,
+    "name": "정렬",
+    "alias": "sorting",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "일반 정렬",
+        "alias": "general-sort",
+        "cards": [
+          [
+            "오름 내림차순 정렬",
+            "intro-inc-dec-sorting",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "문자열 정렬",
+            "intro-string-sort",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "단어 정렬",
+            "intro-sorting-words",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "K번째 수 구하기",
+            "challenge-kth-number",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "두 개의 동일한 수열",
+            "challenge-two-equal-series",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "2개씩 그룹짓기",
+            "challenge-group-of-pairs",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "순서를 바꾸었을 때 같은 단어인지 판별하기",
+            "challenge-determine-same-word",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "k번째로 신기한 문자열",
+            "challenge-kth-special-string",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "중앙값 계산 2",
+            "test-get-median-2",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "객체",
+        "alias": "class",
+        "cards": [
+          [
+            "007",
+            "intro-007",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "Next Level",
+            "intro-next-level",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "코드네임",
+            "intro-code-name",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "폭탄 해제",
+            "challenge-bomb-removal",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "상품 코드",
+            "challenge-product-code",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "사는 지역",
+            "challenge-where-live",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "비오는 날",
+            "test-rainy-day",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 3,
+        "name": "객체 정렬",
+        "alias": "object-sorting",
+        "cards": [
+          [
+            "키를 기준으로 정렬",
+            "intro-sort-by-height",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "국영수 순이지",
+            "intro-korean-english-math-order",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "총점 비교",
+            "intro-compare-total-points",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "줄 세우기",
+            "intro-line-up-students",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "개인정보",
+            "challenge-personal-info",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "키, 몸무게를 기준으로 정렬",
+            "challenge-sort-by-height-and-weight",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "원점으로부터의 거리",
+            "challenge-distance-from-origin",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "정렬된 수 위치 알아내기",
+            "challenge-indices-of-sorted-array",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "줄 세우기 2",
+            "test-line-up-students-2",
+            "Test",
+            "Easy"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 4,
+    "name": "시뮬레이션 I",
+    "alias": "simulation-i",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "날짜와 시간 계산",
+        "alias": "datetime-calculation",
+        "cards": [
+          [
+            "Time to Time",
+            "intro-time-to-time",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "Date to Date",
+            "intro-date-to-date",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "DateTime to DateTime",
+            "challenge-datetime-to-datetime",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "요일 맞추기",
+            "challenge-guess-day-of-week",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "그 요일은",
+            "test-the-day-of-the-day",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "Notation",
+        "alias": "notation",
+        "cards": [
+          [
+            "2진수로 변환하기",
+            "intro-convert-to-binary",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "십진수로 변환하기",
+            "intro-convert-to-decimal",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "여러가지 진수변환",
+            "challenge-various-numeral-system-transformations",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "십진수와 이진수 2",
+            "challenge-decimal-and-binary-number-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "진수 to 진수",
+            "test-transformation-of-number-system",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 3,
+        "name": "구간 칠하기",
+        "alias": "flood-fill-1d",
+        "cards": [
+          [
+            "블럭쌓는 명령2",
+            "intro-block-stacking-commands2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "최대로 겹치는 구간",
+            "intro-maximum-overlapped-segments",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "최대로 겹치는 지점",
+            "challenge-maximum-overlapped-points",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "왔다 갔던 구역 2",
+            "challenge-area-been-to-and-from2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "흰검 칠하기",
+            "challenge-painting-white-black",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "신기한 타일 뒤집기",
+            "test-strange-flipping-tiles",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 4,
+        "name": "사각형 칠하기",
+        "alias": "flood-fill-2d",
+        "cards": [
+          [
+            "사각형의 총 넓이 2",
+            "intro-total-width-of-a-rectangle2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "겹치지 않는 사각형의 넓이",
+            "intro-area-of-non-overlapping-rectangle",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "색종이의 총 넓이",
+            "challenge-the-total-area-of-colored-paper",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "잔해물을 덮기 위한 사각형의 최소 넓이",
+            "challenge-minimum-area-of-rectangle-to-cover-debris",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "계속 중첩되는 사각형",
+            "test-continuously-overlapping-squares",
+            "Test",
+            "Easy"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 5,
+    "name": "시뮬레이션 II",
+    "alias": "simulation-ii",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "최장 연속 부분 수열",
+        "alias": "longest-subsequence",
+        "cards": [
+          [
+            "연속되는 수 2",
+            "intro-continuous-number2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "연속되는 수 3",
+            "challenge-continuous-number3",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "연속되는 수 4",
+            "challenge-continuous-number4",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "T를 초과하는 연속 부분 수열",
+            "test-subsequence-above-t",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "배열 기록",
+        "alias": "keep-track-with-array",
+        "cards": [
+          [
+            "만나는 그 순간",
+            "intro-the-moment-we-meet",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "벌금은 누구에게",
+            "intro-who-will-pay",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "선두를 지켜라",
+            "challenge-keep-the-lead",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "좌우로 움직이는 로봇",
+            "challenge-robot-moving-from-side-to-side",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "악수와 전염병의 상관관계 2",
+            "challenge-correlation-between-shaking-hands-and-infectious-diseases2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "선두를 지켜라 3",
+            "test-keep-the-lead-3",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 3,
+        "name": "dx dy technique",
+        "alias": "dx-dy-technique",
+        "cards": [
+          [
+            "방향에 맞춰 이동",
+            "intro-move-in-direction",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "문자에 따른 명령 2",
+            "intro-text-based-commands2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "1이 3개 이상 있는 위치",
+            "intro-place-more-than-3-ones",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "작은 구슬의 이동",
+            "intro-small-marble-movement",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "빙빙 돌며 수로 직사각형 채우기",
+            "intro-snail-number-square",
+            "Introduction",
+            "Hard"
+          ],
+          [
+            "되돌아오기",
+            "challenge-come-back",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "되돌아오기 2",
+            "challenge-come-back-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "격자 위의 편안한 상태",
+            "challenge-comfortable-state-on-the-grid",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "거울에 레이저 쏘기 2",
+            "challenge-shoot-a-laser-in-the-mirror-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "빙빙 돌며 정수로 사각형 채우기 2",
+            "challenge-snail-number-square-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "빙빙 돌며 사각형 채우기",
+            "challenge-snail-alphabet-square",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "가운데에서 시작하여 빙빙 돌기",
+            "challenge-snail-start-from-center",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "이동경로상에 있는 모든 숫자 더하기",
+            "test-add-all-the-numbers-on-the-path",
+            "Test",
+            "Medium"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 6,
+    "name": "완전탐색 I",
+    "alias": "exhaustive-search-i",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "자리 수 단위로 완전탐색",
+        "alias": "index-based-search",
+        "cards": [
+          [
+            "모이자",
+            "intro-gather",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "괄호 쌍 만들어주기 3",
+            "intro-pair-parentheses-3",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "일렬로 서있는 소 2",
+            "intro-cattle-in-a-rowing-up-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "$1 \\times 3$ 안의 최대 동전 수",
+            "intro-best-place-of-13",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "체크판위에서 2",
+            "intro-on-the-checkboard-2",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "이상한 진수 2",
+            "challenge-awkward-digits-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "마라톤 중간에 택시타기 2",
+            "challenge-taking-a-taxi-in-the-middle-of-the-marathon-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "원 모양으로 되어있는 방",
+            "challenge-a-room-in-a-circle",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "괄호 쌍 만들어주기 2",
+            "challenge-pair-parentheses-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "인접하지 않은 2개의 수",
+            "challenge-two-non-adjacent-numbers",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "씨 오 더블유 2",
+            "challenge-c-o-w-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "Carry 피하기 2",
+            "challenge-escaping-carry-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "오목",
+            "challenge-O-mok",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "숨은 단어 찾기 2",
+            "challenge-find-hidden-words-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "최고의 13위치 2",
+            "challenge-best-place-of-13-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "특정 수와 근접한 합",
+            "test-sum-close-to-particular-number",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "구간 단위로 완전탐색",
+        "alias": "interval-based-exhaustive-search",
+        "cards": [
+          [
+            "구간 중 최대 합",
+            "intro-max-sum-of-subarray",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "G or H 3",
+            "intro-G-or-H-3",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "특정 구간의 원소 평균값",
+            "intro-elemental-mean-value-for-a-particular-interval",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "아름다운 수열 2",
+            "challenge-beautiful-sequence-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "바구니 안의 사탕 2",
+            "challenge-candy-in-the-basket-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "G or H 2",
+            "challenge-G-or-H-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "밭의 높이를 고르게하기",
+            "test-equalizing-the-height-of-the-field",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 3,
+        "name": "자리 마다 숫자를 정하는 완전탐색",
+        "alias": "set-number-for-each-digit",
+        "cards": [
+          [
+            "한 가지로 열리는 자물쇠",
+            "intro-one-way-lock",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "개발자의 능력 3",
+            "intro-ability-of-developer-3",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "두 가지로 열리는 자물쇠",
+            "challenge-a-two-way-lock",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "숫자 카운트",
+            "challenge-numeric-count",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "개발자의 능력 2",
+            "challenge-ability-of-developer-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "개발팀의 능력",
+            "test-the-capabilities-of-the-development-team",
+            "Test",
+            "Medium"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 7,
+    "name": "완전탐색 II",
+    "alias": "exhaustive-search-ii",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "물체 단위로 완전탐색",
+        "alias": "object-based-search",
+        "cards": [
+          [
+            "좌표평면 위의 특정 구역 2",
+            "intro-specific-zone-above-the-2d-coordinate-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "가장 가까운 두 점 사이의 거리",
+            "intro-closest-pair-of-points",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "삼각형 만들기",
+            "intro-create-triangle",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "운행 되고 있는 시간",
+            "challenge-hours-in-service",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "겹치지 않는 선분 2",
+            "challenge-line-segments-that-do-not-overlap-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "스승의 은혜 2",
+            "challenge-the-grace-form-teacher-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "상해버린 치즈",
+            "challenge-rotten-cheese",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "개발자의 순위",
+            "challenge-developers-rank",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "이상한 폭탄 2",
+            "challenge-strange-bomb-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "선분 3개 지우기",
+            "challenge-remove-three-segments",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "스승의 은혜 3",
+            "test-the-grace-form-teacher-3",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "값을 기준으로 완전탐색",
+        "alias": "value-based-search",
+        "cards": [
+          [
+            "숫자들의 합 중 최대",
+            "intro-maximum-of-sum-of-numbers",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "데이터센터의 온도 조정 2",
+            "intro-adjusting-the-temperature-of-the-data-center-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "흥미로운 숫자 2",
+            "challenge-interesting-numbers-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "정보에 따른 수 2",
+            "challenge-number-based-on-information-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "등차수열",
+            "challenge-arithmetic-sequence",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "빙산의 일각 2",
+            "challenge-the-tip-of-the-iceberg-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "팰린드롬 수 찾기",
+            "test-find-the-number-of-palindrome",
+            "Test",
+            "Medium"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 8,
+    "name": "완전탐색 III",
+    "alias": "exhaustive-search-iii",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "상황을 일일이 가정해보고 진행하는 완전탐색",
+        "alias": "assume-a-value",
+        "cards": [
+          [
+            "야바위",
+            "intro-ya-rock",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "수 2배 후 하나 제거하기",
+            "intro-multiply-two-and-remove-one-number",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "수를 여러번 사용하여 특정 수 만들기",
+            "challenge-create-a-specific-number-using-multiple-numbers",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "3개의 선 2",
+            "challenge-three-lines-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "좌표평면 위의 균형 2",
+            "challenge-balance-on-coordinate-plane-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "팀으로 하는 틱택토 2",
+            "challenge-tic-tac-to-as-a-team-2",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "등장하지 않는 문자열의 길이",
+            "challenge-length-of-string-that-does-not-appear",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "원소 값들의 최대 합",
+            "test-maximum-sum-of-element-values",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "기준을 새로 설정하여 완전탐색",
+        "alias": "set-new-standards",
+        "cards": [
+          [
+            "독서실의 거리두기 5",
+            "intro-study-cafe-keeping-distance-5",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "가장 작은 x 찾기",
+            "intro-find-smallest-x",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "가장 많이 나온 쌍",
+            "intro-the-most-frequent-pair",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "수들의 최대 차",
+            "intro-maximum-difference-in-numbers",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "훌륭한 점프",
+            "intro-great-jump",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "A, B, C, D 찾기 2",
+            "challenge-find-a-b-c-d-2",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "독서실의 거리두기 4",
+            "challenge-study-cafe-keeping-distance-4",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "초기 수열 복원하기",
+            "challenge-restore-initial-sequence",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "이상한 폭탄 3",
+            "challenge-strange-bomb-3",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "언덕 깎기",
+            "challenge-hill-cutting",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "구간 잘 나누기",
+            "challenge-divide-sections-well",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "최대 H 점수 2",
+            "challenge-maximum-h-score-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "최대 최소간의 차",
+            "test-difference-between-maximum-and-minimum",
+            "Test",
+            "Medium"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 9,
+    "name": "케이스별로 나누기",
+    "alias": "case-work",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "겹치는 경우",
+        "alias": "overlapping-cases",
+        "cards": [
+          [
+            "두 선분",
+            "intro-two-lines",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "두 직사각형",
+            "intro-two-rectangles",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "구역 청소",
+            "challenge-district-cleaning",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "전부 겹치는 선분",
+            "challenge-overlapping-line-segments",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "전부 겹치는 선분 2",
+            "test-overlapping-line-segments-2",
+            "Test",
+            "Easy"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "일어난 상황에 대한 추론",
+        "alias": "reasoning",
+        "cards": [
+          [
+            "비둘기와 전기줄",
+            "intro-pigeons-and-electric-cords",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "달리자",
+            "challenge-run-and-run",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "코딩톡",
+            "challenge-coding-talk",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "X 달리기",
+            "test-x-run",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 3,
+        "name": "좋은 전략을 추려내기",
+        "alias": "organize-strategy",
+        "cards": [
+          [
+            "순간이동",
+            "intro-teleportation",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "연속된 정수 만들기 2",
+            "intro-create-consecutive-numbers-2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "독서실의 거리두기 3",
+            "intro-study-cafe-keeping-distance-3",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "개발자의 가위바위보",
+            "challenge-developers-rock-paper-scissors",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "연속된 정수 만들기 3",
+            "challenge-create-consecutive-numbers-3",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "독서실의 거리두기 2",
+            "challenge-study-cafe-keeping-distance-2",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "ABC 줄 세우기",
+            "test-abc-line-up",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 4,
+        "name": "가능한 상황을 나열하기",
+        "alias": "list-all-possible-situations",
+        "cards": [
+          [
+            "순위 경쟁2",
+            "intro-ranking-competition2",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "두 번째로 작은 수의 위치",
+            "challenge-location-of-the-second-smallest-number",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "L, R 그리고 B",
+            "challenge-l-r-and-b",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "순위 경쟁",
+            "challenge-ranking-competition",
+            "Problem",
+            "Medium"
+          ],
+          [
+            "세 수의 최대 곱",
+            "test-maximum-product-of-three-numbers",
+            "Test",
+            "Hard"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "order": 10,
+    "name": "Ad-Hoc",
+    "alias": "ad-hoc",
+    "lessons": [
+      {
+        "order": 1,
+        "name": "지극히 최선인 전략이 확실히 정해지는 경우",
+        "alias": "clearly-defined-optimal-strategy",
+        "cards": [
+          [
+            "움직이는 블록",
+            "intro-moving-block",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "최소 와이파이 수",
+            "intro-minimum-number-of-wifi",
+            "Introduction",
+            "Medium"
+          ],
+          [
+            "홀수 짝수의 묶음",
+            "challenge-odd-even-bundle",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "수열의 순서 바꾸기",
+            "challenge-reorder-sequence",
+            "Problem",
+            "Hard"
+          ],
+          [
+            "2개씩 그룹짓기 2",
+            "test-group-of-pairs-2",
+            "Test",
+            "Medium"
+          ]
+        ]
+      },
+      {
+        "order": 2,
+        "name": "고려해야 할 대상이 뚜렷이 정해지는 경우",
+        "alias": "obvious-candidates",
+        "cards": [
+          [
+            "A, B, C 찾기",
+            "intro-finding-a-b-c",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "두 점으로 만드는 직사각형",
+            "intro-rectangle-made-of-two-points",
+            "Introduction",
+            "Easy"
+          ],
+          [
+            "A, B, C, D 찾기",
+            "challenge-find-a-b-c-d",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "두 점으로 만드는 정사각형",
+            "challenge-square-made-of-two-points",
+            "Problem",
+            "Easy"
+          ],
+          [
+            "전부 포함하는 선분",
+            "test-all-inclusive-segment",
+            "Test",
+            "Easy"
+          ]
+        ]
+      }
+    ]
+  }
+]
