@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `████░░░░░░░░░░░░░░░░` **81/396** (20%)
+**전체** `████░░░░░░░░░░░░░░░░` **84/396** (21%)
 
-<progress value="81" max="396"></progress>
+<progress value="84" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 10/47 (21%) | `██░░░░░░░░` |
+| Ch4. 조건문 | 13/47 (28%) | `███░░░░░░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -183,9 +183,9 @@
 
 ### L4. if elif else 조건문
 
-- [ ] [물의 상태](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-state-of-water) · 기본 · 쉬움
-- [ ] [시력 검사 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-eye-test-2) · 연습 · 쉬움
-- [ ] [살 수 있는 물건](https://www.codetree.ai/ko/trails/complete/curated-cards/test-things-able-to-buy) · 테스트 · 쉬움
+- [x] [물의 상태](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-state-of-water) · 기본 · 쉬움
+- [x] [시력 검사 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-eye-test-2) · 연습 · 쉬움
+- [x] [살 수 있는 물건](https://www.codetree.ai/ko/trails/complete/curated-cards/test-things-able-to-buy) · 테스트 · 쉬움
 
 ### L5. if elif elif else 조건문
 
