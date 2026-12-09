@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `█████░░░░░░░░░░░░░░░` **94/396** (24%)
+**전체** `█████░░░░░░░░░░░░░░░` **97/396** (24%)
 
-<progress value="94" max="396"></progress>
+<progress value="97" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 23/47 (49%) | `█████░░░░░` |
+| Ch4. 조건문 | 26/47 (55%) | `██████░░░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -208,9 +208,9 @@
 
 ### L8. 비교 연산자와 조건문
 
-- [ ] [비교 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-comparison-operator) · 기본 · 쉬움
-- [ ] [4가지 관계연산자](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-four-relational-operators) · 연습 · 쉬움
-- [ ] [4번의 크기 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/test-4-time-comparison) · 테스트 · 쉬움
+- [x] [비교 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-comparison-operator) · 기본 · 쉬움
+- [x] [4가지 관계연산자](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-four-relational-operators) · 연습 · 쉬움
+- [x] [4번의 크기 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/test-4-time-comparison) · 테스트 · 쉬움
 
 ### L9. and 연산자
 
