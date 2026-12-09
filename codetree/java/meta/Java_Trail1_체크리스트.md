@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `████░░░░░░░░░░░░░░░░` **84/396** (21%)
+**전체** `█████░░░░░░░░░░░░░░░` **94/396** (24%)
 
-<progress value="84" max="396"></progress>
+<progress value="94" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 13/47 (28%) | `███░░░░░░░` |
+| Ch4. 조건문 | 23/47 (49%) | `█████░░░░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -189,22 +189,22 @@
 
 ### L5. if elif elif else 조건문
 
-- [ ] [출석 부르기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-calling-attendance) · 기본 · 쉬움
-- [ ] [등급 매기기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-ranking) · 연습 · 쉬움
-- [ ] [알파벳에 따른 평가](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-evaluation-by-alphabet) · 연습 · 쉬움
-- [ ] [살 수 있는 물건 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-things-able-to-buy-2) · 테스트 · 쉬움
+- [x] [출석 부르기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-calling-attendance) · 기본 · 쉬움
+- [x] [등급 매기기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-ranking) · 연습 · 쉬움
+- [x] [알파벳에 따른 평가](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-evaluation-by-alphabet) · 연습 · 쉬움
+- [x] [살 수 있는 물건 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-things-able-to-buy-2) · 테스트 · 쉬움
 
 ### L6. if if 조건문
 
-- [ ] [최대 2번의 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-up-to-2-calculations) · 기본 · 쉬움
-- [ ] [정수의 조건 여부 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-numbers-condition-2) · 연습 · 쉬움
-- [ ] [두 번의 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/test-two-operations) · 테스트 · 쉬움
+- [x] [최대 2번의 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-up-to-2-calculations) · 기본 · 쉬움
+- [x] [정수의 조건 여부 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-numbers-condition-2) · 연습 · 쉬움
+- [x] [두 번의 연산](https://www.codetree.ai/ko/trails/complete/curated-cards/test-two-operations) · 테스트 · 쉬움
 
 ### L7. if else if else 조건문
 
-- [ ] [두 수의 짝홀 여부](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-parity-of-two-numbers) · 기본 · 쉬움
-- [ ] [특정 조건 두 정수 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-specific-comparison-of-two-natural-numbers) · 연습 · 쉬움
-- [ ] [3 또는 5의 배수](https://www.codetree.ai/ko/trails/complete/curated-cards/test-multiples-of-3-or-5) · 테스트 · 쉬움
+- [x] [두 수의 짝홀 여부](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-parity-of-two-numbers) · 기본 · 쉬움
+- [x] [특정 조건 두 정수 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-specific-comparison-of-two-natural-numbers) · 연습 · 쉬움
+- [x] [3 또는 5의 배수](https://www.codetree.ai/ko/trails/complete/curated-cards/test-multiples-of-3-or-5) · 테스트 · 쉬움
 
 ### L8. 비교 연산자와 조건문
 
