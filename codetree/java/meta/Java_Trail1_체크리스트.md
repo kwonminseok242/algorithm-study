@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `█████░░░░░░░░░░░░░░░` **97/396** (24%)
+**전체** `█████░░░░░░░░░░░░░░░` **103/396** (26%)
 
-<progress value="97" max="396"></progress>
+<progress value="103" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 26/47 (55%) | `██████░░░░` |
+| Ch4. 조건문 | 32/47 (68%) | `███████░░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -214,12 +214,12 @@
 
 ### L9. and 연산자
 
-- [ ] [점수 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-score-comparison) · 기본 · 쉬움
-- [ ] [범위 안의 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-number-in-range) · 기본 · 쉬움
-- [ ] [시력 검사](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-eye-test) · 연습 · 쉬움
-- [ ] [특정 조건 세 정수 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-specific-comparison-of-three-natural-numbers) · 연습 · 보통
-- [ ] [세 정수의 최솟값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-minimum-of-three-numbers) · 연습 · 어려움
-- [ ] [세 수의 중간값](https://www.codetree.ai/ko/trails/complete/curated-cards/test-median-of-three-numbers) · 테스트 · 쉬움
+- [x] [점수 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-score-comparison) · 기본 · 쉬움
+- [x] [범위 안의 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-number-in-range) · 기본 · 쉬움
+- [x] [시력 검사](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-eye-test) · 연습 · 쉬움
+- [x] [특정 조건 세 정수 비교](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-specific-comparison-of-three-natural-numbers) · 연습 · 보통
+- [x] [세 정수의 최솟값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-minimum-of-three-numbers) · 연습 · 어려움
+- [x] [세 수의 중간값](https://www.codetree.ai/ko/trails/complete/curated-cards/test-median-of-three-numbers) · 테스트 · 쉬움
 
 ### L10. or 연산자
 
