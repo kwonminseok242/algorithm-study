@@ -9,7 +9,7 @@
 
 **전체** `█████░░░░░░░░░░░░░░░` **103/396** (26%)
 
-<progress value="103" max="396"></progress>
+
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
@@ -223,9 +223,9 @@
 
 ### L10. or 연산자
 
-- [ ] [범위 밖의 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-number-out-of-range) · 기본 · 쉬움
-- [ ] [정수의 조건 여부 3](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-numbers-condition-3) · 연습 · 쉬움
-- [ ] [둘 중 하나의 배수](https://www.codetree.ai/ko/trails/complete/curated-cards/test-multiple-of-either) · 테스트 · 쉬움
+- [x] [범위 밖의 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-number-out-of-range) · 기본 · 쉬움
+- [x] [정수의 조건 여부 3](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-numbers-condition-3) · 연습 · 쉬움
+- [x] [둘 중 하나의 배수](https://www.codetree.ai/ko/trails/complete/curated-cards/test-multiple-of-either) · 테스트 · 쉬움
 
 ### L11. and, or 혼합
 
