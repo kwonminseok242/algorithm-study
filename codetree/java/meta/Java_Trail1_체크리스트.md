@@ -7,7 +7,7 @@
 
 ## 진행률
 
-**전체** `█████░░░░░░░░░░░░░░░` **103/396** (26%)
+**전체** `██████░░░░░░░░░░░░░░` **111/396** (28%)
 
 
 
@@ -16,7 +16,7 @@
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 32/47 (68%) | `███████░░░` |
+| Ch4. 조건문 | 40/47 (85%) | `████████░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -229,20 +229,20 @@
 
 ### L11. and, or 혼합
 
-- [ ] [굉장한 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-amazing-number) · 기본 · 쉬움
-- [ ] [수의 계절은](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-season-of-num) · 기본 · 쉬움
-- [ ] [장학금](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-scholarship) · 연습 · 쉬움
-- [ ] [좀 더 어려운 수학 점수](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-math-scores-are-more-difficult) · 연습 · 보통
-- [ ] [두 사람](https://www.codetree.ai/ko/trails/complete/curated-cards/test-two-person) · 테스트 · 쉬움
+- [x] [굉장한 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-amazing-number) · 기본 · 쉬움
+- [x] [수의 계절은](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-season-of-num) · 기본 · 쉬움
+- [x] [장학금](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-scholarship) · 연습 · 쉬움
+- [x] [좀 더 어려운 수학 점수](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-math-scores-are-more-difficult) · 연습 · 보통
+- [x] [두 사람](https://www.codetree.ai/ko/trails/complete/curated-cards/test-two-person) · 테스트 · 쉬움
 
 ### L12. 중첩 조건문
 
-- [ ] [남녀노소 구분짓기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-sex-and-age) · 기본 · 쉬움
-- [ ] [윤년인가](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-is-leap-year) · 기본 · 쉬움
-- [ ] [출력결과 61](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201814) · 연습 · 쉬움
-- [ ] [일 수 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-number-of-days-in-month) · 연습 · 보통
-- [ ] [최댓값 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-maximum-value) · 연습 · 어려움
-- [ ] [코로나 매뉴얼](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-covid-manual) · 연습 · 어려움
+- [x] [남녀노소 구분짓기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-sex-and-age) · 기본 · 쉬움
+- [x] [윤년인가](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-is-leap-year) · 기본 · 쉬움
+- [x] [출력결과 61](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201814) · 연습 · 쉬움
+- [x] [일 수 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-number-of-days-in-month) · 연습 · 보통
+- [x] [최댓값 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-maximum-value) · 연습 · 어려움
+- [x] [코로나 매뉴얼](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-covid-manual) · 연습 · 어려움
 - [ ] [중앙값 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-find-the-median) · 테스트 · 쉬움
 
 ---
