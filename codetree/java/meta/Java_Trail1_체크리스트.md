@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `██████░░░░░░░░░░░░░░` **111/396** (28%)
+**전체** `██████░░░░░░░░░░░░░░` **118/396** (30%)
 
-
+<progress value="118" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 40/47 (85%) | `████████░░` |
+| Ch4. 조건문 | 47/47 (100%) | `██████████` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -243,7 +243,7 @@
 - [x] [일 수 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-number-of-days-in-month) · 연습 · 보통
 - [x] [최댓값 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-maximum-value) · 연습 · 어려움
 - [x] [코로나 매뉴얼](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-covid-manual) · 연습 · 어려움
-- [ ] [중앙값 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-find-the-median) · 테스트 · 쉬움
+- [x] [중앙값 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-find-the-median) · 테스트 · 쉬움
 
 ---
 
