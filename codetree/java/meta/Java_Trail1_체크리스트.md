@@ -7,16 +7,16 @@
 
 ## 진행률
 
-**전체** `██████░░░░░░░░░░░░░░` **118/396** (30%)
+**전체** `██████░░░░░░░░░░░░░░` **111/396** (28%)
 
-<progress value="118" max="396"></progress>
+
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 47/47 (100%) | `██████████` |
+| Ch4. 조건문 | 40/47 (85%) | `████████░░` |
 | Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
@@ -251,12 +251,12 @@
 
 ### L1. for문 a → b 1씩 증가
 
-- [ ] [차례로 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-print-in-order) · 기본 · 쉬움
-- [ ] [입력받는 수 부터 100까지 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-number-from-given-num-to-100) · 연습 · 쉬움
-- [ ] [출력결과 1](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201517) · 연습 · 쉬움
-- [ ] [출력결과 8](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201528) · 연습 · 쉬움
-- [ ] [출력결과 10](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201530) · 연습 · 쉬움
-- [ ] [1부터 n까지 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/test-print-from-1-to-n) · 테스트 · 쉬움
+- [x] [차례로 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-print-in-order) · 기본 · 쉬움
+- [x] [입력받는 수 부터 100까지 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-number-from-given-num-to-100) · 연습 · 쉬움
+- [x] [출력결과 1](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201517) · 연습 · 쉬움
+- [x] [출력결과 8](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201528) · 연습 · 쉬움
+- [x] [출력결과 10](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201530) · 연습 · 쉬움
+- [x] [1부터 n까지 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/test-print-from-1-to-n) · 테스트 · 쉬움
 
 ### L2. for문 a → b 2씩 증가
 
