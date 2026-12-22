@@ -260,9 +260,9 @@
 
 ### L2. for문 a → b 2씩 증가
 
-- [ ] [증가시키며 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-increase-and-print) · 기본 · 쉬움
-- [ ] [정수 입력받아 배수 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-multiple-of-input) · 연습 · 쉬움
-- [ ] [홀수만 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-odd) · 테스트 · 쉬움
+- [x] [증가시키며 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-increase-and-print) · 기본 · 쉬움
+- [x] [정수 입력받아 배수 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-multiple-of-input) · 연습 · 쉬움
+- [x] [홀수만 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-odd) · 테스트 · 쉬움
 
 ### L3. for문 b → a 1씩 감소
 
