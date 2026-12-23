@@ -10,16 +10,16 @@
 
 ## 진행률
 
-**전체** `██████░░░░░░░░░░░░░░` **71/241** (29%)
+**전체** `██████░░░░░░░░░░░░░░` **75/241** (31%)
 
-<progress value="71" max="241"></progress>
+<progress value="75" max="241"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
-| Ch1. 함수 | 39/46 (85%) | `████████░░` |
+| Ch1. 함수 | 42/46 (91%) | `█████████░` |
 | Ch2. 재귀함수 | 1/27 (4%) | `░░░░░░░░░░` |
 | Ch3. 정렬 | 14/25 (56%) | `██████░░░░` |
-| Ch4. 시뮬레이션 I | 0/21 (0%) | `░░░░░░░░░░` |
+| Ch4. 시뮬레이션 I | 1/21 (5%) | `░░░░░░░░░░` |
 | Ch5. 시뮬레이션 II | 17/23 (74%) | `███████░░░` |
 | Ch6. 완전탐색 I | 0/29 (0%) | `░░░░░░░░░░` |
 | Ch7. 완전탐색 II | 0/18 (0%) | `░░░░░░░░░░` |
@@ -83,9 +83,9 @@
 
 ### L4. 변수의 영역
 
-- [ ] [함수를 이용한 부분 문자열의 위치 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-find-the-location-of-a-substring-using-a-function) · 기본 · 쉬움
-- [ ] [출력결과 84](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-84) · 기본 · 쉬움
-- [ ] [출력결과 85](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-85) · 기본 · 쉬움
+- [x] [함수를 이용한 부분 문자열의 위치 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-find-the-location-of-a-substring-using-a-function) · 기본 · 쉬움
+- [x] [출력결과 84](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-84) · 기본 · 쉬움
+- [x] [출력결과 85](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-85) · 기본 · 쉬움
 - [ ] [나누고 빼면서 합하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-divide-and-subtract-and-add-up) · 연습 · 쉬움
 - [ ] [출력결과 87](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-87) · 연습 · 쉬움
 - [ ] [출력결과 86](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-86) · 연습 · 쉬움
@@ -194,7 +194,7 @@
 
 ### L3. 구간 칠하기
 
-- [ ] [블럭쌓는 명령2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-block-stacking-commands2) · 기본 · 쉬움
+- [x] [블럭쌓는 명령2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-block-stacking-commands2) · 기본 · 쉬움
 - [ ] [최대로 겹치는 구간](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-maximum-overlapped-segments) · 기본 · 보통
 - [ ] [최대로 겹치는 지점](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-maximum-overlapped-points) · 연습 · 쉬움
 - [ ] [왔다 갔던 구역 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-area-been-to-and-from2) · 연습 · 보통
