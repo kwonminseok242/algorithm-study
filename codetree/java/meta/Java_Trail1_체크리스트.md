@@ -7,17 +7,17 @@
 
 ## 진행률
 
-**전체** `██████░░░░░░░░░░░░░░` **111/396** (28%)
+**전체** `███████░░░░░░░░░░░░░` **131/396** (33%)
 
-
+<progress value="131" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 출력 | 33/33 (100%) | `██████████` |
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
-| Ch4. 조건문 | 40/47 (85%) | `████████░░` |
-| Ch5. 단순 반복문 | 0/83 (0%) | `░░░░░░░░░░` |
+| Ch4. 조건문 | 47/47 (100%) | `██████████` |
+| Ch5. 단순 반복문 | 13/83 (16%) | `██░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
 | Ch8. 2차원 배열 | 0/19 (0%) | `░░░░░░░░░░` |
@@ -266,10 +266,10 @@
 
 ### L3. for문 b → a 1씩 감소
 
-- [ ] [감소시키며 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-decrease-and-print) · 기본 · 쉬움
-- [ ] [특정 숫자 도달하기 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reaching-specific-number-2) · 연습 · 쉬움
-- [ ] [B부터 A까지 감소](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-dec-from-b-to-a) · 연습 · 쉬움
-- [ ] [홀수만 출력 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-odd-2) · 테스트 · 쉬움
+- [x] [감소시키며 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-decrease-and-print) · 기본 · 쉬움
+- [x] [특정 숫자 도달하기 2](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reaching-specific-number-2) · 연습 · 쉬움
+- [x] [B부터 A까지 감소](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-dec-from-b-to-a) · 연습 · 쉬움
+- [x] [홀수만 출력 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-odd-2) · 테스트 · 쉬움
 
 ### L4. while문 a → b 1씩 증가
 

@@ -30,17 +30,17 @@
 
 ### Java
 
-**Trail 1** `██████░░░░░░░░░░░░░░` **118/396** (30%)  
+**Trail 1** `███████░░░░░░░░░░░░░` **131/396** (33%)  
 [체크리스트](codetree/java/meta/Java_Trail1_체크리스트.md) 기준 · Ch1~Ch4 완료 · Ch5 진행
 
-<progress value="118" max="396"></progress>
+<progress value="131" max="396"></progress>
 
 | 트랙 | 상태 | 비고 |
 |---|---|---|
 | Python Trail 1 | 396/396 (100%) | 전체 완료 |
 | Python Trail 2 | 75/241 (31%) | Ch1 · Ch2 · Ch3 · Ch4 · Ch5 진행 |
 | Python Trail 3~5 | 맛보기 | 풀이 일부만 |
-| Java Trail 1 | 118/396 (30%) | Ch1~Ch4 완료 · Ch5 진행 |
+| Java Trail 1 | 131/396 (33%) | Ch1~Ch4 완료 · Ch5 진행 |
 | SQL · 프로그래머스 | 병행 | `sql/`, `프로그래머스/` |
 
 ## 디렉터리
