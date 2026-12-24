@@ -10,13 +10,13 @@
 
 ## 진행률
 
-**전체** `███████░░░░░░░░░░░░░` **79/241** (33%)
+**전체** `██████░░░░░░░░░░░░░░` **75/241** (31%)
 
-<progress value="79" max="241"></progress>
+
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
-| Ch1. 함수 | 46/46 (100%) | `██████████` |
+| Ch1. 함수 | 42/46 (91%) | `█████████░` |
 | Ch2. 재귀함수 | 1/27 (4%) | `░░░░░░░░░░` |
 | Ch3. 정렬 | 14/25 (56%) | `██████░░░░` |
 | Ch4. 시뮬레이션 I | 1/21 (5%) | `░░░░░░░░░░` |
@@ -31,7 +31,7 @@
 
 ## Ch1. 함수
 
-- [ ] Ch1 완료
+- [x] Ch1 완료
 
 ### L1. 값을 반환하지 않는 함수
 
@@ -86,10 +86,10 @@
 - [x] [함수를 이용한 부분 문자열의 위치 구하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-find-the-location-of-a-substring-using-a-function) · 기본 · 쉬움
 - [x] [출력결과 84](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-84) · 기본 · 쉬움
 - [x] [출력결과 85](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-85) · 기본 · 쉬움
-- [x] [나누고 빼면서 합하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-divide-and-subtract-and-add-up) · 연습 · 쉬움
-- [x] [출력결과 87](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-87) · 연습 · 쉬움
-- [x] [출력결과 86](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-86) · 연습 · 쉬움
-- [x] [특정 구간의 합](https://www.codetree.ai/ko/trails/complete/curated-cards/test-sum-of-specific-intervals) · 테스트 · 쉬움
+- [ ] [나누고 빼면서 합하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-divide-and-subtract-and-add-up) · 연습 · 쉬움
+- [ ] [출력결과 87](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-87) · 연습 · 쉬움
+- [ ] [출력결과 86](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-86) · 연습 · 쉬움
+- [ ] [특정 구간의 합](https://www.codetree.ai/ko/trails/complete/curated-cards/test-sum-of-specific-intervals) · 테스트 · 쉬움
 
 ---
 

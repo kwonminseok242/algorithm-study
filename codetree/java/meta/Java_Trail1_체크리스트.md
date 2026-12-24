@@ -9,7 +9,7 @@
 
 **전체** `███████░░░░░░░░░░░░░` **131/396** (33%)
 
-<progress value="131" max="396"></progress>
+
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
@@ -273,9 +273,9 @@
 
 ### L4. while문 a → b 1씩 증가
 
-- [ ] [증가시키며 출력하기 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-increase-and-print-2) · 기본 · 쉬움
-- [ ] [N까지 자연수 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-1-to-n) · 연습 · 쉬움
-- [ ] [별 N개 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-print-n-stars) · 테스트 · 쉬움
+- [x] [증가시키며 출력하기 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-increase-and-print-2) · 기본 · 쉬움
+- [x] [N까지 자연수 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-1-to-n) · 연습 · 쉬움
+- [x] [별 N개 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-print-n-stars) · 테스트 · 쉬움
 
 ### L5. while문 a → b 2씩 증가
 
