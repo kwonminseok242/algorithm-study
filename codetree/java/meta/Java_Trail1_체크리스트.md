@@ -7,9 +7,9 @@
 
 ## 진행률
 
-**전체** `███████░░░░░░░░░░░░░` **137/396** (35%)
+**전체** `███████░░░░░░░░░░░░░` **134/396** (34%)
 
-<progress value="137" max="396"></progress>
+
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
@@ -17,7 +17,7 @@
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
 | Ch4. 조건문 | 47/47 (100%) | `██████████` |
-| Ch5. 단순 반복문 | 19/83 (23%) | `██░░░░░░░░` |
+| Ch5. 단순 반복문 | 16/83 (19%) | `██░░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
 | Ch8. 2차원 배열 | 0/19 (0%) | `░░░░░░░░░░` |
@@ -285,9 +285,9 @@
 
 ### L6. while문 b → a 1씩 감소
 
-- [ ] [감소시키며 출력하기 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-decrease-and-print-2) · 기본 · 쉬움
-- [ ] [n부터 1까지 정수 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-n-to-1) · 연습 · 쉬움
-- [ ] [짝수만 출력 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-even-2) · 테스트 · 쉬움
+- [x] [감소시키며 출력하기 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-decrease-and-print-2) · 기본 · 쉬움
+- [x] [n부터 1까지 정수 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-n-to-1) · 연습 · 쉬움
+- [x] [짝수만 출력 2](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-even-2) · 테스트 · 쉬움
 
 ### L7. n번 반복하기
 
