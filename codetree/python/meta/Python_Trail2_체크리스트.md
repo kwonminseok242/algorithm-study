@@ -10,14 +10,14 @@
 
 ## 진행률
 
-**전체** `███████░░░░░░░░░░░░░` **84/241** (35%)
+**전체** `███████░░░░░░░░░░░░░` **89/241** (37%)
 
-<progress value="84" max="241"></progress>
+<progress value="89" max="241"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 함수 | 46/46 (100%) | `██████████` |
-| Ch2. 재귀함수 | 6/27 (22%) | `██░░░░░░░░` |
+| Ch2. 재귀함수 | 11/27 (41%) | `████░░░░░░` |
 | Ch3. 정렬 | 14/25 (56%) | `██████░░░░` |
 | Ch4. 시뮬레이션 I | 1/21 (5%) | `░░░░░░░░░░` |
 | Ch5. 시뮬레이션 II | 17/23 (74%) | `███████░░░` |
@@ -108,11 +108,11 @@
 
 ### L2. 값을 반환하는 재귀함수
 
-- [ ] [1부터 특정 수까지의 합 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-sum-from-1-to-a-certain-number-2) · 기본 · 쉬움
-- [ ] [각 자리 숫자의 제곱](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-square-of-each-digit) · 기본 · 쉬움
-- [ ] [1이 되는 순간까지](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-until-the-moment-I-reach-one) · 기본 · 쉬움
-- [ ] [재귀함수를 이용한 피보나치 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-fibonacci-using-recursive-function) · 기본 · 쉬움
-- [ ] [출력결과 9](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-k201529) · 기본 · 쉬움
+- [x] [1부터 특정 수까지의 합 2](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-sum-from-1-to-a-certain-number-2) · 기본 · 쉬움
+- [x] [각 자리 숫자의 제곱](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-square-of-each-digit) · 기본 · 쉬움
+- [x] [1이 되는 순간까지](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-until-the-moment-I-reach-one) · 기본 · 쉬움
+- [x] [재귀함수를 이용한 피보나치 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-fibonacci-using-recursive-function) · 기본 · 쉬움
+- [x] [출력결과 9](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-k201529) · 기본 · 쉬움
 - [ ] [Factorial](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-factorial) · 연습 · 쉬움
 - [ ] [홀수 짝수에 따른 출력값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-output-value-based-on-odd-even-numbers) · 연습 · 쉬움
 - [ ] [출력결과 73](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201828) · 연습 · 쉬움
