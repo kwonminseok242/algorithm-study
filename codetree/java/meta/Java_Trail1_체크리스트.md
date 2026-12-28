@@ -7,9 +7,9 @@
 
 ## 진행률
 
-**전체** `███████░░░░░░░░░░░░░` **134/396** (34%)
+**전체** `███████░░░░░░░░░░░░░` **144/396** (36%)
 
-
+<progress value="144" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
@@ -17,7 +17,7 @@
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
 | Ch4. 조건문 | 47/47 (100%) | `██████████` |
-| Ch5. 단순 반복문 | 16/83 (19%) | `██░░░░░░░░` |
+| Ch5. 단순 반복문 | 26/83 (31%) | `███░░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
 | Ch8. 2차원 배열 | 0/19 (0%) | `░░░░░░░░░░` |
@@ -291,10 +291,10 @@
 
 ### L7. n번 반복하기
 
-- [ ] [문자 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-print-text) · 기본 · 쉬움
-- [ ] [문자열 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-string) · 연습 · 쉬움
-- [ ] [A/B 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-a-divide-b) · 연습 · 어려움
-- [ ] [N번 더하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-add-n-times) · 테스트 · 쉬움
+- [x] [문자 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-print-text) · 기본 · 쉬움
+- [x] [문자열 출력하기](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-print-string) · 연습 · 쉬움
+- [x] [A/B 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-a-divide-b) · 연습 · 어려움
+- [x] [N번 더하기](https://www.codetree.ai/ko/trails/complete/curated-cards/test-add-n-times) · 테스트 · 쉬움
 
 ### L8. if 안의 for
 
