@@ -19,8 +19,9 @@ SQL과 프로그래머스 문제도 함께 진행합니다.
 
 ## 진행률
 
-> 진행률은 각 체크리스트의 `[x]` 개수입니다. 분모는 코드트리 커리큘럼 문제 수입니다.  
-> [Python Trail 1](codetree/python/meta/Python_Trail1_체크리스트.md) · [Python Trail 2](codetree/python/meta/Python_Trail2_체크리스트.md) · [Java Trail 1](codetree/java/meta/Java_Trail1_체크리스트.md)
+> 진행률은 각 체크리스트의 `[x]` 개수입니다. 분모는 코드트리 커리큘럼·SQL 고득점 Kit 문제 수입니다.  
+> [Python Trail 1](codetree/python/meta/Python_Trail1_체크리스트.md) · [Python Trail 2](codetree/python/meta/Python_Trail2_체크리스트.md) · [Java Trail 1](codetree/java/meta/Java_Trail1_체크리스트.md) · [SQL](sql/meta/SQL_체크리스트.md)  
+> 체크한 뒤 `python3 update_progress.py`를 실행하면 아래 숫자가 맞춰집니다.
 
 ### Python
 
@@ -41,13 +42,21 @@ SQL과 프로그래머스 문제도 함께 진행합니다.
 
 <progress value="144" max="396"></progress>
 
+### SQL
+
+**고득점 Kit** `░░░░░░░░░░░░░░░░░░░░` **0/106** (0%)  
+[체크리스트](sql/meta/SQL_체크리스트.md) 기준 · 시작 전
+
+<progress value="0" max="106"></progress>
+
 | 트랙 | 상태 | 비고 |
 |---|---|---|
 | Python Trail 1 | 396/396 (100%) | 전체 완료 |
 | Python Trail 2 | 89/241 (37%) | Ch1 · Ch2 · Ch3 · Ch4 · Ch5 진행 |
 | Python Trail 3~5 | 맛보기 | 풀이 일부만 |
 | Java Trail 1 | 144/396 (36%) | Ch1~Ch4 완료 · Ch5 진행 |
-| SQL · 프로그래머스 | 병행 | `sql/`, `프로그래머스/` |
+| SQL 고득점 Kit | 0/106 (0%) | 시작 전 |
+| 프로그래머스 | 병행 | `프로그래머스/` |
 
 ## 디렉터리
 
@@ -55,7 +64,7 @@ SQL과 프로그래머스 문제도 함께 진행합니다.
 codetree/
   Trail_map.md             코드트리 Trail 전체 맵
   python/                  Python 노트·풀이
-    meta/                  Trail 체크리스트 · 진행률 스크립트
+    meta/                  Trail 체크리스트
     trail1_notes/ …        챕터별 개념 노트
     trail1/ …              문제별 풀이 (.py + README)
   java/                    Java 노트·풀이
@@ -65,7 +74,9 @@ codetree/
 프로그래머스/               프로그래머스 문제 풀이
 sql/
   SQL_문법.md              MySQL 조회 문법 정리
+  meta/                    SQL 체크리스트
   programmers/             프로그래머스 SQL 고득점 Kit
+update_progress.py         Python · Java · SQL 진행률 갱신
 assets/                    README 이미지
 ```
 
@@ -84,3 +95,9 @@ assets/                    README 이미지
 - 노트·풀이: [codetree/java](codetree/java) · 운영 문서: [meta](codetree/java/meta)
 - Trail 1 개념: [trail1_notes](codetree/java/trail1_notes) · 풀이: [trail1](codetree/java/trail1)
 - 진행률 원본: [Java_Trail1_체크리스트.md](codetree/java/meta/Java_Trail1_체크리스트.md)
+
+### SQL 노트
+
+- 문법: [sql/SQL_문법.md](sql/SQL_문법.md)
+- 체크리스트: [sql/meta/SQL_체크리스트.md](sql/meta/SQL_체크리스트.md)
+- 문제 풀이: [sql/programmers](sql/programmers)

@@ -13,6 +13,7 @@
 - [오늘 할 일.md](meta/오늘%20할%20일.md)
 - [데일리 체크인 프롬프트.md](meta/데일리%20체크인%20프롬프트.md)
 - [Java_Trail1_체크리스트.md](meta/Java_Trail1_체크리스트.md)
+- 진행률 갱신: 저장소 루트에서 `python3 update_progress.py`
 
 ## Trail 1. 프로그래밍 기초
 
