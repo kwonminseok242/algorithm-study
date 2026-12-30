@@ -10,13 +10,13 @@
 
 ## 진행률
 
-**전체** `░░░░░░░░░░░░░░░░░░░░` **0/106** (0%)
+**전체** `░░░░░░░░░░░░░░░░░░░░` **2/106** (2%)
 
-<progress value="0" max="106"></progress>
+<progress value="2" max="106"></progress>
 
 | Part | 진행 | 바 |
 |---|---:|:---|
-| SELECT | 0/33 (0%) | `░░░░░░░░░░` |
+| SELECT | 2/33 (6%) | `█░░░░░░░░░` |
 | SUM, MAX, MIN | 0/10 (0%) | `░░░░░░░░░░` |
 | GROUP BY | 0/24 (0%) | `░░░░░░░░░░` |
 | IS NULL | 0/8 (0%) | `░░░░░░░░░░` |
@@ -29,8 +29,8 @@
 
 - [ ] SELECT 완료
 
-- [ ] [평균 일일 대여 요금 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/151136) · Lv1
-- [ ] [인기있는 아이스크림](https://school.programmers.co.kr/learn/courses/30/lessons/133024) · Lv1
+- [x] [평균 일일 대여 요금 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/151136) · Lv1
+- [x] [인기있는 아이스크림](https://school.programmers.co.kr/learn/courses/30/lessons/133024) · Lv1
 - [ ] [과일로 만든 아이스크림 고르기](https://school.programmers.co.kr/learn/courses/30/lessons/133025) · Lv1
 - [ ] [조건에 맞는 도서 리스트 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/144853) · Lv1
 - [ ] [12세 이하인 여자 환자 목록 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/132201) · Lv1
