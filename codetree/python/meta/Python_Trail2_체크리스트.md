@@ -10,14 +10,14 @@
 
 ## 진행률
 
-**전체** `███████░░░░░░░░░░░░░` **89/241** (37%)
+**전체** `████████░░░░░░░░░░░░` **95/241** (39%)
 
-<progress value="89" max="241"></progress>
+<progress value="95" max="241"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 함수 | 46/46 (100%) | `██████████` |
-| Ch2. 재귀함수 | 11/27 (41%) | `████░░░░░░` |
+| Ch2. 재귀함수 | 17/27 (63%) | `██████░░░░` |
 | Ch3. 정렬 | 14/25 (56%) | `██████░░░░` |
 | Ch4. 시뮬레이션 I | 1/21 (5%) | `░░░░░░░░░░` |
 | Ch5. 시뮬레이션 II | 17/23 (74%) | `███████░░░` |
@@ -95,7 +95,7 @@
 
 ## Ch2. 재귀함수
 
-- [ ] Ch2 완료
+- [x] Ch2 완료
 
 ### L1. 값을 반환하지 않는 재귀함수
 
@@ -113,12 +113,12 @@
 - [x] [1이 되는 순간까지](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-until-the-moment-I-reach-one) · 기본 · 쉬움
 - [x] [재귀함수를 이용한 피보나치 수](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-fibonacci-using-recursive-function) · 기본 · 쉬움
 - [x] [출력결과 9](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-reading-k201529) · 기본 · 쉬움
-- [ ] [Factorial](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-factorial) · 연습 · 쉬움
-- [ ] [홀수 짝수에 따른 출력값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-output-value-based-on-odd-even-numbers) · 연습 · 쉬움
-- [ ] [출력결과 73](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201828) · 연습 · 쉬움
-- [ ] [출력결과 52](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201728) · 연습 · 보통
-- [ ] [재귀함수를 이용한 최댓값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-maximum-value-with-recursive-function) · 연습 · 보통
-- [ ] [출력결과 18](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201540) · 연습 · 어려움
+- [x] [Factorial](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-factorial) · 연습 · 쉬움
+- [x] [홀수 짝수에 따른 출력값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-output-value-based-on-odd-even-numbers) · 연습 · 쉬움
+- [x] [출력결과 73](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201828) · 연습 · 쉬움
+- [x] [출력결과 52](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201728) · 연습 · 보통
+- [x] [재귀함수를 이용한 최댓값](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-maximum-value-with-recursive-function) · 연습 · 보통
+- [x] [출력결과 18](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201540) · 연습 · 어려움
 - [ ] [큰 수 자리수의 합](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-sum-of-large-numeric-digits) · 연습 · 쉬움
 - [ ] [출력결과 19](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201542) · 연습 · 쉬움
 - [ ] [재귀함수를 이용한 3N + 1 수열](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-3n-plus-1-sequence-with-recursive-function) · 연습 · 쉬움

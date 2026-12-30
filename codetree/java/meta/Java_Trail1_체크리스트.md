@@ -7,9 +7,9 @@
 
 ## 진행률
 
-**전체** `███████░░░░░░░░░░░░░` **144/396** (36%)
+**전체** `███████░░░░░░░░░░░░░` **147/396** (37%)
 
-<progress value="144" max="396"></progress>
+<progress value="147" max="396"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
@@ -17,7 +17,7 @@
 | Ch2. 입출력 | 25/25 (100%) | `██████████` |
 | Ch3. 연산자 | 13/13 (100%) | `██████████` |
 | Ch4. 조건문 | 47/47 (100%) | `██████████` |
-| Ch5. 단순 반복문 | 26/83 (31%) | `███░░░░░░░` |
+| Ch5. 단순 반복문 | 29/83 (35%) | `████░░░░░░` |
 | Ch6. 다중 반복문 | 0/61 (0%) | `░░░░░░░░░░` |
 | Ch7. 1차원 배열 | 0/50 (0%) | `░░░░░░░░░░` |
 | Ch8. 2차원 배열 | 0/19 (0%) | `░░░░░░░░░░` |
@@ -298,9 +298,9 @@
 
 ### L8. if 안의 for
 
-- [ ] [숫자의 증감](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-increasing-and-decreasing-numbers) · 기본 · 쉬움
-- [ ] [높은 수에서 낮은 수까지](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-from-high-to-low) · 연습 · 쉬움
-- [ ] [자연수면 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-natural-number) · 테스트 · 쉬움
+- [x] [숫자의 증감](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-increasing-and-decreasing-numbers) · 기본 · 쉬움
+- [x] [높은 수에서 낮은 수까지](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-from-high-to-low) · 연습 · 쉬움
+- [x] [자연수면 출력](https://www.codetree.ai/ko/trails/complete/curated-cards/test-output-only-natural-number) · 테스트 · 쉬움
 
 ### L9. 반복문 안의 if
 
