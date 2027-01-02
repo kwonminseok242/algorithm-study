@@ -10,14 +10,14 @@
 
 ## 진행률
 
-**전체** `████████░░░░░░░░░░░░` **101/241** (42%)
+**전체** `█████████░░░░░░░░░░░` **105/241** (44%)
 
-<progress value="101" max="241"></progress>
+<progress value="105" max="241"></progress>
 
 | Chapter | 진행 | 바 |
 |---|---:|:---|
 | Ch1. 함수 | 46/46 (100%) | `██████████` |
-| Ch2. 재귀함수 | 23/27 (85%) | `████████░░` |
+| Ch2. 재귀함수 | 27/27 (100%) | `██████████` |
 | Ch3. 정렬 | 14/25 (56%) | `██████░░░░` |
 | Ch4. 시뮬레이션 I | 1/21 (5%) | `░░░░░░░░░░` |
 | Ch5. 시뮬레이션 II | 17/23 (74%) | `███████░░░` |
@@ -125,10 +125,10 @@
 - [x] [100으로 나눈 나머지의 수열](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-sequence-of-remainder-divided-by-100) · 연습 · 쉬움
 - [x] [출력결과 28](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201629) · 연습 · 보통
 - [x] [출력결과 82](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201839) · 연습 · 보통
-- [ ] [이상한 수열](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-a-strange-sequence) · 연습 · 보통
-- [ ] [출력결과 29](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201631) · 연습 · 어려움
-- [ ] [출력결과 27](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201628) · 연습 · 어려움
-- [ ] [재귀함수를 이용한 최소공배수](https://www.codetree.ai/ko/trails/complete/curated-cards/test-least-common-multiple-using-recursive-function) · 테스트 · 어려움
+- [x] [이상한 수열](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-a-strange-sequence) · 연습 · 보통
+- [x] [출력결과 29](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201631) · 연습 · 어려움
+- [x] [출력결과 27](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-reading-k201628) · 연습 · 어려움
+- [x] [재귀함수를 이용한 최소공배수](https://www.codetree.ai/ko/trails/complete/curated-cards/test-least-common-multiple-using-recursive-function) · 테스트 · 어려움
 
 ---
 

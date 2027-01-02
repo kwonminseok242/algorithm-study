@@ -30,10 +30,10 @@ SQL과 프로그래머스 문제도 함께 진행합니다.
 
 <progress value="396" max="396"></progress>
 
-**Trail 2** `████████░░░░░░░░░░░░` **101/241** (42%)  
+**Trail 2** `█████████░░░░░░░░░░░` **105/241** (44%)  
 [체크리스트](codetree/python/meta/Python_Trail2_체크리스트.md) 기준 · Ch1 · Ch2 · Ch3 · Ch4 · Ch5 진행
 
-<progress value="101" max="241"></progress>
+<progress value="105" max="241"></progress>
 
 ### Java
 
@@ -52,7 +52,7 @@ SQL과 프로그래머스 문제도 함께 진행합니다.
 | 트랙 | 상태 | 비고 |
 |---|---|---|
 | Python Trail 1 | 396/396 (100%) | 전체 완료 |
-| Python Trail 2 | 101/241 (42%) | Ch1 · Ch2 · Ch3 · Ch4 · Ch5 진행 |
+| Python Trail 2 | 105/241 (44%) | Ch1 · Ch2 · Ch3 · Ch4 · Ch5 진행 |
 | Python Trail 3~5 | 맛보기 | 풀이 일부만 |
 | Java Trail 1 | 147/396 (37%) | Ch1~Ch4 완료 · Ch5 진행 |
 | SQL 고득점 Kit | 15/106 (14%) | SELECT 진행 |
